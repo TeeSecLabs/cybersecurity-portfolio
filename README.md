@@ -45,3 +45,23 @@ Projects will include:
 ## Portfolio Development
 
 This repository is a work in progress and will continue to grow as I complete new cybersecurity labs, coursework, projects, and certifications.
+
+## Project Index
+
+| Project | Focus | Status |
+| --- | --- | --- |
+| [Security frameworks and controls](security-framework-and-controls/README.md) | CIA triad and risk management | Existing study notes |
+| [Simulated risk assessment](security-framework-and-controls/risk-assessment-emample.md) | Risk prioritization and control recommendations | Existing simulated exercise |
+| [Failed login detection](projects/failed-login-detection/README.md) | Python and SOC triage | AI-assisted starter lab; learner work pending |
+
+## Learning Roadmap
+
+| Planned project | Deliverable |
+| --- | --- |
+| SQL security investigations | A local SQLite database with synthetic events and documented queries |
+| Linux hardening | A lab VM checklist and before/after configuration notes |
+| Incident response | A fictional alert triage report with findings and next steps |
+| Cloud security | A sandbox identity and access management review with least-privilege recommendations |
+| AI security | A controlled toy application threat model and defensive evaluation |
+
+Project write-ups should distinguish completed independent work, coursework, and AI-assisted scaffolding. Use only authorized lab environments and fictional or sanitized data.
