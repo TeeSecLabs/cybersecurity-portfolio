@@ -84,4 +84,4 @@ I also learned that effective cybersecurity requires a combination of technical 
 * Security policy concepts
 ## Project Files
 
-- [Simulated Cybersecurity Risk Assessment](risk-assessment-example.md)
+- [Simulated Cybersecurity Risk Assessment](risk-assessment-emample.md)
