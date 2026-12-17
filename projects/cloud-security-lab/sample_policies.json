@@ -1,0 +1,60 @@
+{
+  "policies": [
+    {
+      "name": "demo-overbroad",
+      "document": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Sid": "FullAccess",
+            "Effect": "Allow",
+            "Action": "*",
+            "Resource": "*"
+          }
+        ]
+      }
+    },
+    {
+      "name": "demo-service-wildcard",
+      "document": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Sid": "BroadRead",
+            "Effect": "Allow",
+            "Action": "s3:Get*",
+            "Resource": "arn:aws:s3:::teesec-fictional-lab/reports/*"
+          }
+        ]
+      }
+    },
+    {
+      "name": "demo-scoped-read",
+      "document": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Sid": "ReadReports",
+            "Effect": "Allow",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::teesec-fictional-lab/reports/*"
+          }
+        ]
+      }
+    },
+    {
+      "name": "demo-deny",
+      "document": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Sid": "ExplicitDeny",
+            "Effect": "Deny",
+            "Action": "*",
+            "Resource": "*"
+          }
+        ]
+      }
+    }
+  ]
+}
